@@ -1,0 +1,24 @@
+# Bioimage Cell Counter
+
+Bioimage analysis prototype around cell-count summaries and traceable thresholds.
+
+## Project Positioning
+
+- Year target: `2025`
+- Language: `python`
+- Theme: `bioinformatics`
+- Tags: `python, bioimage, counts`
+- Maintainer signature: `Red@`
+
+## Repository Layout
+
+- `src/` application or library code
+- `tests/` smoke and parsing checks
+- `docs/` design notes, architecture, release notes
+- `data/` compact fixtures and example manifests
+- `examples/` runnable local examples
+
+## Rationale
+
+This repository is written as a serious standalone project rather than a toy snapshot.
+The code is intentionally readable, with explicit notes from Red@ on workflow and evolution.
